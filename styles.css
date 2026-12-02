@@ -90,10 +90,11 @@
 }
 .pub-timeline-dated{grid-template-columns:repeat(3,minmax(0,1fr))}
 .pub-timeline-dated span{letter-spacing:.06em}
+.pub-timeline-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .pub-card .pub-timeline{margin-top:auto;padding-top:1rem}
 .pub-card .pub-summary{margin-bottom:1.4rem}
 @media(max-width:740px){
-  .pub-timeline-dated{grid-template-columns:1fr;row-gap:.9rem}
+  .pub-timeline-dated,.pub-timeline-4{grid-template-columns:1fr;row-gap:.9rem}
   .pub-timeline-dated li{padding:0 0 0 1.4rem}
   .pub-timeline-dated li:before{left:3px;right:auto;top:.6rem;bottom:-1.3rem;border-top:0;border-left:1px solid var(--red)}
   .pub-timeline-dated li:last-child:before{display:none}
