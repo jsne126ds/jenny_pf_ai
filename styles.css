@@ -52,3 +52,9 @@
 /* 작은 텍스트 링크의 터치 영역 확장(레이아웃 변화 없음) */
 .hero-bottom>a,.back-top{display:inline-block;padding:16px 10px;margin:-16px -10px}
 .back-top{margin-left:auto}
+.character-links{list-style:none;margin:.9rem 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.4rem;font-size:.9375rem}
+.character-links li{display:inline-flex;align-items:center;gap:.45rem}
+.character-links li span{font-size:.75rem;color:var(--muted);letter-spacing:.02em}
+.character-links-label{font-size:.6875rem;font-weight:600;letter-spacing:.12em;color:var(--red)}
+.character-link{display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.character-link:hover{text-decoration-thickness:2px}
