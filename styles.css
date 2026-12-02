@@ -49,3 +49,5 @@
   .publication-platform{flex-direction:row;flex-wrap:wrap;gap:1rem;padding-top:0}
   .related-work{grid-template-columns:1fr;gap:.75rem;padding-top:2rem}
 }
+/* 작은 텍스트 링크의 터치 영역 확장(레이아웃 변화 없음) */
+.hero-bottom>a,.back-top{display:inline-block;padding:16px 10px;margin:-16px -10px}
