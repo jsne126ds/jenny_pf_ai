@@ -100,3 +100,5 @@
   .pub-timeline-dated li:last-child:before{display:none}
   .pub-timeline-dated li:after{top:.35rem}
 }
+.header .wordmark{min-height:44px;align-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .15s}
+.header .wordmark:active{opacity:.6}

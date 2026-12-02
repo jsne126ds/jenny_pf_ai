@@ -63,3 +63,11 @@ tabs.forEach((tab, index) => {
     if (target !== undefined) { event.preventDefault(); activateTab(tabs[target], true); }
   });
 });
+
+// 상단 로고: 누르면 맨 위로 이동한 뒤 페이지를 새로 불러옵니다.
+document.querySelector('[data-reload]')?.addEventListener('click', event => {
+  event.preventDefault();
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.scrollTo(0, 0);
+  window.location.replace(window.location.pathname + window.location.search);
+});
