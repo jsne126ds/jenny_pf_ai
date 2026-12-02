@@ -25,17 +25,6 @@
 @media(max-width:740px){.print-number{top:-31px}.hero-visual{margin-top:43px}}
 
 .header nav{font-size:.875rem}
-.publications{padding-top:6rem;word-break:keep-all;overflow-wrap:anywhere}
-.publications .eyebrow{font-size:.75rem;letter-spacing:.12em}
-.publications .section-heading{margin-bottom:1.25rem}
-.publications-intro{max-width:44rem;font-size:1rem;color:var(--muted);line-height:1.9;margin-bottom:2rem}
-.publication-list{border-top:1px solid var(--ink)}
-.publication-entry{display:grid;grid-template-columns:minmax(9rem,.28fr) minmax(0,1fr);gap:2rem;padding:2rem 0;border-bottom:1px solid var(--rule);align-items:start}
-.publication-entry:last-child{border-bottom-color:var(--ink)}
-.publication-platform{display:flex;flex-direction:column;gap:.5rem;font-size:.875rem;padding-top:.25rem;color:var(--red)}
-.publication-category{font-size:.875rem;color:var(--muted)}
-.publication-content h3{font-size:clamp(1.25rem,2vw,1.625rem);font-weight:600;letter-spacing:-.04em;line-height:1.6}
-.publication-content p{font-size:1rem;color:var(--muted);margin-top:.6rem;line-height:1.8}
 .related-work{display:grid;grid-template-columns:minmax(9rem,.28fr) minmax(0,1fr);gap:2rem;padding-top:3rem;word-break:keep-all;overflow-wrap:anywhere}
 .related-work h2{font-size:1.125rem;font-weight:600;line-height:1.8;letter-spacing:-.025em}
 .related-work p{font-size:1rem;color:var(--muted);line-height:1.9;max-width:46rem}
@@ -43,10 +32,6 @@
   .header{height:auto;display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1.1rem 6% .75rem}
   .header-caption{justify-self:end}
   .header nav{grid-column:1/-1;width:100%;margin:0;gap:.75rem;justify-content:space-between}
-  .publications{padding-top:4rem}
-  .publications-intro{margin-bottom:1.5rem}
-  .publication-entry{grid-template-columns:1fr;gap:.75rem;padding:1.5rem 0}
-  .publication-platform{flex-direction:row;flex-wrap:wrap;gap:1rem;padding-top:0}
   .related-work{grid-template-columns:1fr;gap:.75rem;padding-top:2rem}
 }
 /* 작은 텍스트 링크의 터치 영역 확장(레이아웃 변화 없음) */
@@ -58,3 +43,48 @@
 .character-links-label{font-size:.6875rem;font-weight:600;letter-spacing:.12em;color:var(--red)}
 .character-link{display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
 .character-link:hover{text-decoration-thickness:2px}
+/* 출간 이력: 타이틀 카드 */
+.publications{padding-top:6rem;word-break:keep-all;overflow-wrap:anywhere}
+.pub-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:2.5rem;align-items:end;padding-bottom:2rem;border-bottom:1px solid var(--ink)}
+.pub-display{font-family:var(--display);font-weight:800;font-size:clamp(64px,8.4vw,124px);line-height:.84;letter-spacing:-2px;color:var(--red);margin:1rem 0 1.1rem}
+.pub-display span{position:relative;white-space:nowrap}
+.pub-display i{font-style:normal;font-size:.28em;position:absolute;top:.1em;right:-.9em}
+.publications h2{font-size:clamp(1.375rem,2.2vw,1.75rem);font-weight:700;letter-spacing:-.04em}
+.pub-intro{font-size:1rem;color:var(--muted);line-height:1.9;max-width:30rem;justify-self:end}
+.pub-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:1.5rem;margin-top:2rem}
+.pub-card{position:relative;display:flex;flex-direction:column;background:var(--paper-light);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:-7px;padding:1.6rem 1.8rem 1.8rem 2.4rem;box-shadow:6px 6px 0 #28251e14;overflow:hidden}
+.pub-card:before{content:'';position:absolute;left:12px;top:14px;bottom:14px;width:6px;background:radial-gradient(circle,var(--paper) 2.2px,transparent 2.6px) 0 0/6px 14px repeat-y}
+.pub-card-top{display:flex;justify-content:space-between;gap:1rem;font-size:.75rem;letter-spacing:.08em;color:var(--muted);padding-bottom:.9rem;border-bottom:1px dashed var(--rule)}
+.pub-card-top span:first-child{font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.1em;color:var(--red)}
+.pub-figure{display:flex;align-items:flex-end;gap:.8rem;margin:1.3rem 0 .6rem;color:var(--red)}
+.pub-figure strong{font-family:var(--display);font-weight:800;font-size:clamp(88px,10vw,150px);line-height:.78;letter-spacing:-3px}
+.pub-figure span{font-family:var(--display);font-weight:600;font-size:.95rem;letter-spacing:.12em;line-height:1.15;color:var(--ink);padding-bottom:.35rem}
+.pub-figure-word strong{font-size:clamp(70px,7vw,104px)}
+.pub-title{font-size:clamp(1.5rem,2.4vw,2.05rem);font-weight:700;letter-spacing:-.05em;line-height:1.35;padding:.2rem 0}
+.pub-summary{font-size:.9375rem;color:var(--muted);margin-top:.35rem}
+.pub-timeline{list-style:none;margin:1.4rem 0 0;padding:1rem 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;counter-reset:none}
+.pub-timeline li{position:relative;font-size:.8125rem;line-height:1.5;padding-top:1.1rem}
+.pub-timeline li:before{content:'';position:absolute;left:0;right:-.75rem;top:.35rem;border-top:1px solid var(--red)}
+.pub-timeline li:last-child:before{right:0}
+.pub-timeline li:after{content:'';position:absolute;left:0;top:calc(.35rem - 3px);width:7px;height:7px;border-radius:50%;background:var(--red)}
+.pub-timeline span{display:block;font-family:var(--display);font-weight:700;font-size:.8rem;letter-spacing:.1em;color:var(--red);margin-bottom:.15rem}
+.pub-stamp{position:absolute;top:3.6rem;right:1.6rem;font-size:.875rem;font-weight:700;letter-spacing:.2em;color:var(--red);border:2px solid var(--red);outline:1px solid var(--red);outline-offset:2px;padding:.3rem .65rem .3rem .85rem;transform:rotate(-9deg);opacity:.85}
+.pub-card-feature .pub-stamp{top:4.2rem}
+.pub-note{font-size:.8125rem;color:var(--muted);margin-top:1.1rem}
+@media(max-width:900px){
+  .pub-head{grid-template-columns:1fr;gap:1rem}
+  .pub-intro{justify-self:start}
+  .pub-grid{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+  .publications{padding-top:4rem}
+  .pub-display{font-size:clamp(52px,16vw,84px);letter-spacing:-1.5px}
+  .pub-card{padding:1.3rem 1.2rem 1.4rem 2rem}
+  .pub-card:before{left:9px}
+  .pub-card-top{font-size:.6875rem}
+  .pub-figure strong{font-size:96px}
+  .pub-figure-word strong{font-size:76px}
+  .pub-stamp{right:1.1rem;font-size:.8125rem}
+  .pub-timeline{grid-template-columns:1fr 1fr;row-gap:1rem}
+  .pub-timeline li:nth-child(2):before{right:0}
+}
