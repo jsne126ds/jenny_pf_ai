@@ -10,10 +10,13 @@ function openDialog(dialog, trigger) {
   document.body.style.overflow = 'hidden';
 }
 
+// 1화 영상은 YouTube(일부 공개)에 있습니다. data-start(초)가 있으면 그 장면부터 재생합니다.
+const FILM_ID = 'e77LeI7JEk8';
 document.querySelectorAll('[data-play]').forEach(button => {
   button.addEventListener('click', () => {
+    const start = parseInt(button.dataset.start || '0', 10) || 0;
+    film.src = `https://www.youtube-nocookie.com/embed/${FILM_ID}?autoplay=1&rel=0&playsinline=1&start=${start}`;
     openDialog(filmDialog, button);
-    film.play().catch(() => { /* Native controls remain available. */ });
   });
 });
 
@@ -28,7 +31,7 @@ document.querySelectorAll('dialog').forEach(dialog => {
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
   dialog.addEventListener('close', () => {
-    if (dialog === filmDialog) film.pause();
+    if (dialog === filmDialog) film.src = 'about:blank';
     document.body.style.overflow = '';
     lastTrigger?.focus();
   });
