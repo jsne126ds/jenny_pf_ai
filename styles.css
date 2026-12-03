@@ -146,3 +146,18 @@
 .notes-title{font-size:16px}
 .scene-marks{grid-column:1/-1}
 }
+.story-text{max-width:780px}
+.story-label{font-size:9px;letter-spacing:1.8px;color:var(--red);font-weight:600;margin:0 0 8px}
+.story-text .story-logline+.story-logline{margin-top:10px}
+.story-text .story-label:not(:first-child){margin-top:28px}
+.story-intent{font-size:13px;line-height:1.95;color:var(--muted);word-break:keep-all}
+.story-intent+.story-intent{margin-top:10px}
+@media(max-width:740px){.story-intent{font-size:12px}}
+.script-page{max-width:760px;background:var(--paper-light);border:1px solid var(--rule);padding:34px 40px;font-size:13px;line-height:1.95;word-break:keep-all}
+.script-page p+p{margin-top:6px}
+.script-scene{font-weight:700;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.script-line{display:grid;grid-template-columns:4.5em 1fr;gap:10px;margin:10px 0}
+.script-line b{color:var(--red)}
+.script-cue{margin-top:18px!important;font-size:11px;color:var(--muted)}
+.script-cue button{color:var(--red);border-bottom:1px solid currentColor;font-weight:600}
+@media(max-width:740px){.script-page{padding:22px 18px;font-size:12px}.script-line{grid-template-columns:3.5em 1fr}}
