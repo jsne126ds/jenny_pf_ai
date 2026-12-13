@@ -191,3 +191,9 @@
 .why-list li:last-child,.decision-list li:last-child{border-bottom:1px solid var(--rule)}
 .why-list b,.decision-list b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
 @media(max-width:740px){.hero-actions{gap:12px;margin-top:23px}.trailer-layout{grid-template-columns:1fr}.trailer-media{max-width:320px}.trailer-logline{font-size:14px}.why-list li,.decision-list li{font-size:12px}}
+
+/* Match the 7:12 title/badge to POST CREDITS featured-work treatment. */
+.trailer-info .trailer-title-row{padding-top:7px;align-items:flex-end;gap:20px}
+.trailer-info .trailer-title-row h3{font-family:var(--display);font-weight:700;font-size:62px;line-height:.87;letter-spacing:-1px;color:var(--red);margin-top:0}
+@media(max-width:1050px){.trailer-info .trailer-title-row h3{font-size:52px}}
+@media(max-width:740px){.trailer-info .trailer-title-row{padding-top:0;gap:15px}.trailer-info .trailer-title-row h3{font-size:42px;letter-spacing:-.5px;padding-right:12px}.trailer-info .trailer-title-row h3 br{display:none}.trailer-info .trailer-title-row .status{align-self:center;margin:0}}
