@@ -358,3 +358,61 @@ html{scroll-padding-top:24px}
   .trailer-stage-caption{bottom:14px;font-size:31px}
   .trailer-stage-caption span,.trailer-stage-label span{font-size:6px}
 }
+
+
+/* Hero: two deliberately different prints for the two films. */
+.hero-visual{isolation:isolate}
+.hero-image{z-index:1}
+.hero-image .print-top span:first-child{color:var(--red);font-weight:700}
+.contact-print.contact-print-trailer{
+  position:absolute;
+  left:-15px;
+  bottom:0;
+  width:35%;
+  padding:8px;
+  background:var(--paper-light);
+  border:1px solid var(--ink);
+  box-shadow:4px 6px 0 #d9d0bc;
+  transform:rotate(-7deg);
+  z-index:3;
+  display:block;
+  color:var(--ink);
+  text-decoration:none;
+  transition:transform .25s ease;
+}
+.contact-print.contact-print-trailer:hover{transform:rotate(-4deg) translateY(-5px)}
+.contact-print.contact-print-trailer img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:9/14;
+  object-fit:cover;
+  object-position:center;
+  background:#11161d;
+}
+.contact-print.contact-print-trailer>div{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:7px;
+  padding:8px 1px 1px;
+  font-size:7px;
+  letter-spacing:.2px;
+  font-weight:600;
+}
+.contact-print.contact-print-trailer>div span:first-child{color:var(--red)}
+.handwritten{z-index:2}
+@media(max-width:1050px){
+  .contact-print.contact-print-trailer{left:-5px;width:38%;padding:7px}
+  .contact-print.contact-print-trailer>div{font-size:6px}
+}
+@media(max-width:740px){
+  .contact-print.contact-print-trailer{left:0;bottom:0;width:38%;padding:6px;transform:rotate(-6deg)}
+  .contact-print.contact-print-trailer>div{font-size:6px;padding-top:6px}
+  .contact-print.contact-print-trailer:hover{transform:rotate(-3deg) translateY(-4px)}
+}
+@media(max-width:420px){
+  .contact-print.contact-print-trailer{width:39%;padding:5px}
+  .contact-print.contact-print-trailer>div{font-size:5px}
+}
+@media(prefers-reduced-motion:reduce){.contact-print.contact-print-trailer{transition:none}}
