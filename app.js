@@ -1,7 +1,6 @@
 'use strict';
 const filmDialog = document.getElementById('film-dialog');
 const film = document.getElementById('film');
-const stillDialog = document.getElementById('still-dialog');
 let lastTrigger = null;
 
 function openDialog(dialog, trigger) {
@@ -18,10 +17,6 @@ document.querySelectorAll('[data-play]').forEach(button => {
     film.src = `https://www.youtube-nocookie.com/embed/${FILM_ID}?autoplay=1&rel=0&playsinline=1&start=${start}`;
     openDialog(filmDialog, button);
   });
-});
-
-document.querySelector('[data-lightbox]').addEventListener('click', event => {
-  openDialog(stillDialog, event.currentTarget);
 });
 
 document.querySelectorAll('dialog').forEach(dialog => {
