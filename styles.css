@@ -161,3 +161,15 @@
 .script-cue{margin-top:18px!important;font-size:11px;color:var(--muted)}
 .script-cue button{color:var(--red);border-bottom:1px solid currentColor;font-weight:600}
 @media(max-width:740px){.script-page{padding:22px 18px;font-size:12px}.script-line{grid-template-columns:3.5em 1fr}}
+
+/* 7:12 trailer — independent work, aligned with the existing editorial design */
+.trailer-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:40px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:25px 0;align-items:center}
+.trailer-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#17191e}
+.trailer-media iframe{display:block;width:100%;height:100%;border:0}
+.trailer-info{min-width:0}
+.trailer-kicker{color:var(--red);font-size:9px;letter-spacing:1.6px;font-weight:600}
+.trailer-info h3{font:700 clamp(56px,6.5vw,92px)/.95 var(--display);color:var(--red);margin-top:12px}
+.trailer-info .project-description{max-width:410px}
+.trailer-link{margin-top:22px}
+@media(max-width:1050px){.trailer-layout{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}}
+@media(max-width:740px){.trailer-layout{grid-template-columns:1fr;gap:24px;padding:17px 0 24px}.trailer-info h3{font-size:58px}.trailer-info .project-description{max-width:none}.trailer-link{margin-top:18px}}
