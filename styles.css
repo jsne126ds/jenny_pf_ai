@@ -250,3 +250,111 @@ html{scroll-padding-top:24px}
   .trailer-work,.work{padding-top:65px}
 }
 @media(prefers-reduced-motion:reduce){.catalog-art img,.catalog-card{transition:none}}
+
+
+/* Unified project detail layout (portrait / landscape formats share one stage). */
+.trailer-layout,.work-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);
+  gap:40px;
+  padding:25px 0;
+  align-items:center;
+}
+.trailer-media,.work-poster{
+  width:100%;
+  max-width:none;
+  aspect-ratio:1.48;
+}
+.trailer-media{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(115deg,#191a20,#2b303b 47%,#17191d);
+  isolation:isolate;
+  overflow:hidden;
+}
+.trailer-media:before,.trailer-media:after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  width:25%;
+  top:0;
+  bottom:0;
+  opacity:.35;
+  pointer-events:none;
+}
+.trailer-media:before{left:0;border-right:1px solid #bcb8aa50;background:repeating-linear-gradient(180deg,transparent 0 19px,#d8d2c51a 20px)}
+.trailer-media:after{right:0;border-left:1px solid #bcb8aa50;background:repeating-linear-gradient(180deg,transparent 0 19px,#d8d2c51a 20px)}
+.trailer-media iframe{
+  position:relative;
+  z-index:2;
+  display:block;
+  height:100%;
+  width:auto;
+  aspect-ratio:9/16;
+  flex:none;
+  max-width:100%;
+  border:0;
+}
+.trailer-stage-label,.trailer-stage-caption{
+  position:absolute;
+  z-index:1;
+  left:19px;
+  right:19px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-start;
+  color:#f8f4eb;
+  pointer-events:none;
+  letter-spacing:1px;
+}
+.trailer-stage-label{top:20px;font-size:9px}
+.trailer-stage-caption{bottom:22px;font:700 clamp(34px,4.8vw,75px)/.9 var(--display)}
+.trailer-stage-label span,.trailer-stage-caption span{font:500 8px/1.5 var(--sans);letter-spacing:1px}
+.trailer-info,.project-info{position:relative;align-self:center;min-width:0}
+.trailer-info .project-title-row,.project-info .project-title-row{display:flex;align-items:flex-end;gap:20px;padding-top:7px}
+.trailer-info .project-title-row h3,.project-info .project-title-row h3{
+  font-family:var(--display);
+  font-size:62px;
+  font-weight:700;
+  line-height:.87;
+  letter-spacing:-1px;
+  margin:0;
+  color:var(--red);
+}
+.trailer-info .project-title-row h3{
+  font-family:'Noto Sans KR',var(--sans);
+  font-size:52px;
+  line-height:1.08;
+  letter-spacing:-3px;
+  font-weight:800;
+}
+.trailer-info .project-title-row .status,.project-info .project-title-row .status{
+  flex:none;
+  margin-bottom:3px;
+}
+.trailer-info .project-subtitle,.project-info .project-subtitle{margin-top:14px}
+.trailer-info .project-description,.project-info .project-description{max-width:410px}
+.trailer-info .project-details,.project-info .project-details{margin-top:20px}
+@media(max-width:1050px){
+  .trailer-layout,.work-layout{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+  .trailer-info .project-title-row h3,.project-info .project-title-row h3{font-size:52px}
+  .trailer-info .project-title-row h3{font-size:43px}
+  .trailer-stage-caption{font-size:42px}
+}
+@media(max-width:740px){
+  .trailer-layout,.work-layout{grid-template-columns:1fr;gap:26px;padding:17px 0 24px}
+  .trailer-media,.work-poster{aspect-ratio:1.6;max-width:none}
+  .trailer-info .project-title-row,.project-info .project-title-row{gap:15px;padding-top:0;align-items:center}
+  .trailer-info .project-title-row h3,.project-info .project-title-row h3{font-size:42px;letter-spacing:-.5px;padding-right:12px}
+  .trailer-info .project-title-row h3{font-size:38px;letter-spacing:-2px}
+  .trailer-info .project-title-row h3 br,.project-info .project-title-row h3 br{display:none}
+  .trailer-info .project-title-row .status,.project-info .project-title-row .status{margin:0}
+  .trailer-info .project-description,.project-info .project-description{max-width:none}
+  .trailer-stage-label,.trailer-stage-caption{left:13px;right:13px}
+  .trailer-stage-label{top:12px;font-size:7px}
+  .trailer-stage-caption{bottom:14px;font-size:31px}
+  .trailer-stage-caption span,.trailer-stage-label span{font-size:6px}
+}
